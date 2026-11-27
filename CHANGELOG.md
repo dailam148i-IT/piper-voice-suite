@@ -2,9 +2,12 @@
 
 Mọi thay đổi đáng chú ý của **PiperVoice Suite** đều được ghi nhận tại đây theo chuẩn [Keep a Changelog](https://keepachangelog.com/vi/1.1.0/) và tuân thủ [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.1] - 2026-11-27
 
-- Mở đường cho tích hợp tùy chọn dịch AI/LLM nâng cao khi bật server LLM cục bộ.
+### Added
+- Mở rộng từ điển Anh→Việt lên **2,953 thuật ngữ** (bổ sung mạnh các thuật ngữ IT/AI mới nhất, Học thuật & Khoa học chuyên ngành, Kinh tế/Tài chính và Tiếng Anh thông dụng).
+- Tăng tốc bộ chuẩn hóa văn bản và bổ sung bảo vệ từ đồng âm tiếng Việt cho các từ ngắn dễ trùng âm tiết.
+- Tăng cường bảo vệ tài nguyên đóng gói và tối ưu bản dựng phát hành cho Desktop & Extension.
 
 ## [1.0.0] - 2026-11-27
 
